@@ -1,0 +1,49 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+.env
+.env.local
+*.env.local
+.env.*.local
+*.pem
+*.mobileprovision
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Xcode
+ios/
+*.xcworkspace
+
+# Android
+android/
+*.keystore
+*.jks
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.*
+*.log
+
+# TypeScript
+*.tsbuildinfo
+expo-env.d.ts
+
+# Supabase local dev
+supabase/.branches
+supabase/.temp
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Testing / coverage
+coverage/
